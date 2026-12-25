@@ -11,9 +11,9 @@ require (
 	github.com/charmbracelet/ultraviolet v0.0.0-20261216112014-4a8c41abade1
 	github.com/charmbracelet/x/ansi v0.12.2
 	github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be
-	github.com/go-ap/activitypub v0.0.0-20261223191506-5c3003f5d1f7
+	github.com/go-ap/activitypub v0.0.0-20261225113052-b7bbc95d8ffd
 	github.com/go-ap/errors v0.0.0-20261107170344-5391268d9d2c
-	github.com/go-ap/filters v0.0.0-20261223191858-6f47233c4be3
+	github.com/go-ap/filters v0.0.0-20261225113525-a5dc3217838d
 	github.com/joho/godotenv v1.5.1
 	github.com/mariusor/bubbles-tree v0.0.0-20260804092904-048968f1532d
 	github.com/mariusor/qstring v0.0.0-20200204164351-5a99d46de39d
@@ -53,7 +53,7 @@ require (
 	github.com/hashicorp/golang-lru v1.0.2 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
-	github.com/jackc/pgx/v5 v5.13.0 // indirect
+	github.com/jackc/pgx/v5 v5.14.0 // indirect
 	github.com/jackc/puddle/v2 v2.2.4 // indirect
 	github.com/jdkato/prose v1.2.1 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
@@ -84,7 +84,7 @@ require (
 	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/neurosnap/sentences.v1 v1.0.7 // indirect
-	modernc.org/libc v1.83.4 // indirect
+	modernc.org/libc v1.83.5 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
